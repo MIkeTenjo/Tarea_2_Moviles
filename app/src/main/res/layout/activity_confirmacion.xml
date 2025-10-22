@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_principal">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="@string/resumen"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_resumen"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="@color/campo_texto_fondo"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="center_horizontal"
+        android:elevation="3dp">
+
+        <ImageView
+            android:id="@+id/imgPersonaje1"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/personaje1"
+            android:contentDescription="@string/personaje_1"
+            android:background="@color/purple_700"
+            android:layout_marginEnd="10dp" />
+
+        <TextView
+            android:id="@+id/txtNombre1"
+            android:text="@string/personaje_1"
+            android:textSize="18sp"
+            android:textColor="@color/texto_principal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:background="@color/campo_texto_fondo"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="center_horizontal"
+        android:elevation="3dp">
+
+        <ImageView
+            android:id="@+id/imgPersonaje2"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/personaje2"
+            android:contentDescription="@string/personaje_2"
+            android:background="@color/purple_700"
+            android:layout_marginEnd="10dp" />
+
+        <TextView
+            android:id="@+id/txtNombre2"
+            android:text="@string/personaje_2"
+            android:textSize="18sp"
+            android:textColor="@color/texto_principal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:background="@color/campo_texto_fondo"
+        android:layout_marginBottom="20dp"
+        android:layout_gravity="center_horizontal"
+        android:elevation="3dp">
+
+        <ImageView
+            android:id="@+id/imgPersonaje3"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/personaje3"
+            android:contentDescription="@string/personaje_3"
+            android:background="@color/purple_700"
+            android:layout_marginEnd="10dp" />
+
+        <TextView
+            android:id="@+id/txtNombre3"
+            android:text="@string/personaje_3"
+            android:textSize="18sp"
+            android:textColor="@color/texto_principal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <TextView
+        android:text="@string/estan_bien_los_datos"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:textColor="#90A4AE"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnAceptar"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/aceptar"
+            android:textColor= "#00796B"
+            android:elevation="3dp" />
+
+        <Button
+            android:id="@+id/btnCancelar"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="@string/cancelar"
+            android:textColor= "#00796B"
+            android:elevation="3dp" />
+    </LinearLayout>
+
+</LinearLayout>
+    </ScrollView>
